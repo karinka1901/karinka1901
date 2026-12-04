@@ -46,14 +46,6 @@ Outside of that, I enjoy experimenting with different technologies and building 
 
 <br>
 
-<picture>
-  <!-- Dark mode -->
-  <source srcset="https://raw.githubusercontent.com/karinka1901/karinka1901/output/github-contribution-grid-snake-dark.svg" media="(prefers-color-scheme: dark)">
-  
-  <!-- Light mode (fallback) -->
-  <img src="https://raw.githubusercontent.com/karinka1901/karinka1901/output/github-contribution-grid-snake.gif" alt="GitHub Snake">
-</picture>
-
 
 
 
