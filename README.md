@@ -1,10 +1,12 @@
-<img width="1043" height="151" alt="Cool Text - Karin Domagalska 520402024722241" src="https://github.com/user-attachments/assets/bce65ea2-5ec4-469b-9394-7720225a0ccf" />
+
 
 <div id="header" align="center">
   
 [![blinkiesCafe-9J](https://github.com/user-attachments/assets/5db091c8-8d6b-4035-8fbb-f004857eb37e)](https://karinka.dev) [![blinkiesCafe-u0](https://github.com/user-attachments/assets/937fa0db-84d7-40f4-8602-2c32871bd52e)](https://karinka1901.itch.io/) [![blinkiesCafe-Zd](https://github.com/user-attachments/assets/7e175423-f1b2-4ec8-b5af-a3b7e4c3ed06)](https://www.linkedin.com/in/karin-domagalska-a137532aa)
   
- 
+ <img width="858" height="109" alt="glitter-15cjjne76e9" src="https://github.com/user-attachments/assets/e553610e-4e24-44b3-bb76-6f9fcc1ae4ee" />
+
+
 
 </div>
 
