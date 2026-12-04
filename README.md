@@ -1,3 +1,4 @@
+<img width="1043" height="151" alt="Cool Text - Karin Domagalska 520402024722241" src="https://github.com/user-attachments/assets/bce65ea2-5ec4-469b-9394-7720225a0ccf" />
 
 <div id="header" align="center">
   
