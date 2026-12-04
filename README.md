@@ -49,6 +49,22 @@ Outside of that, I enjoy experimenting with different technologies and building 
 <br>
 
 
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/karinka1901/karinka1901/main/dist/pet.svg">
+
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/karinka1901/karinka1901/main/dist/pet-light.svg">
+
+  <img
+    alt="My GitHub pet"
+    src="https://raw.githubusercontent.com/karinka1901/karinka1901/main/dist/pet.svg"
+    width="100%">
+</picture>
+
+
 
 
 
