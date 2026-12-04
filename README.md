@@ -23,6 +23,8 @@ I am a recent IT graduate specializing in **Game Development** and I primarily w
 
 Outside of that, I enjoy experimenting with different technologies and building small projects across a range of tools and languages.  ![kittyrolleyes](https://github.com/user-attachments/assets/53e7aa00-91d7-4cd6-b08c-c4ffca7c176a)
 
+<img src="output/bonsai-growth.gif" width="384" alt="My Git Bonsai" />
+
 
 
 
