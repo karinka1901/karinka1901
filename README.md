@@ -10,7 +10,7 @@
 I'm a recent IT graduate with a Bachelor of Engineering in Information Technology, specialising in Game Development. I've worked on immersive applications and XR projects, and I'm currently expanding my software development skills, focusing on backend development with C# and ASP.NET Core.  ![kittyrolleyes](https://github.com/user-attachments/assets/53e7aa00-91d7-4cd6-b08c-c4ffca7c176a)
 
 <div>
-<img src="https://gitglance-eight.vercel.app/api/langs?username=karinka1901&style=vercel-lines&theme=kangel" alt="GitHub stats" />
+<a href="https://github-readme-insight-terminal-asci.vercel.app/"><img src="https://github-readme-insight-terminal-asci.vercel.app/svg/lang-history?user=karinka1901&amp;theme=windows&amp;years=10" alt="Language history"></a>
 <img src="output/bonsai-growth.gif" width="384" alt="My Git Bonsai" />
 
 </div>
